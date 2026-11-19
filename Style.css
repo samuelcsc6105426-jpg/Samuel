@@ -1,0 +1,125 @@
+/* GENERAL DESIGN */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* HEADER */
+
+header {
+    background-color: #173f63;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* NAVIGATION */
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: #319b91;
+}
+
+/* HOME PAGE */
+
+.home {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #eaf3f8;
+}
+
+.home h1 {
+    font-size: 40px;
+    color: #173f63;
+}
+
+/* CONTENT */
+
+.content {
+    padding: 40px;
+    text-align: center;
+    min-height: 400px;
+}
+
+.content h1 {
+    color: #173f63;
+}
+
+/* PROJECTS */
+
+.project {
+    background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 600px;
+    border-radius: 10px;
+}
+
+/* FORM */
+
+form {
+    max-width: 450px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #245d86;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #319b91;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #173f63;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 600px) {
+
+    nav a {
+        display: block;
+    }
+
+    .home h1 {
+        font-size: 28px;
+    }
+
+    .content {
+        padding: 20px;
+    }
+
+}
